@@ -1,0 +1,43 @@
+unit 1:
+1.Write a note on grid computing. 
+2.Write a note on cluster computing.
+3.Discuss cloud computing characteristics in detail.
+---------------------------------------------------------------------
+unit 2:
+1. Explain how remote procedural call happens.
+2. Differentiate between traditional computing architecture and cloud computing 
+architecture. 
+3.. Explain pros and cons of Cloud Computing.
+
+---------------------------------------------------------------------
+unit 3:
+1. Identify the privacy and security challenges in cloud   computing.
+2.Write a note on     (i) Public clouds     
+                      (ii) Private clouds   
+                       (iii) Community clouds    (iv) Hybrid clouds  
+
+---------------------------------------------------------------------
+unit 4:
+1.Define Virtualization and illustrate its benefits.
+2.Explain the Implementation Levels of Virtualization.
+3.Explain Binary Translation with full virtualization.
+4.Explain paravirtualization in detail.
+5.Differentiate between full virtualization and para virtualization.
+6.Explain how Xen is different from another virtualization platform. Explain its element 
+for Virtualization. 
+---------------------------------------------------------------------
+unit 5:
+1. Write a difference between Iaas, Paas, and SaaS
+2.How does the Virtualization Support the Linux Platform 
+3.Explain different approaches to virtualization. Define Hypervisor.
+4. Discuss the use of Hypervisor in Cloud Computing.
+5. Discuss type-1 hypervisor in detail. 
+6. Discuss type-2 hypervisor in detail.
+
+---------------------------------------------------------------------
+unit 6:
+1.Write a short note on Amazon EC2. 
+2.Write a short note on the Google compute engine. 
+3.Write a short note on Microsoft Azure.
+ 
+---------------------------------------------------------------------

@@ -1,0 +1,101 @@
+lambda Fuctions:
+Here’s a concise guide to **Lambda Functions** in Python, presented point-wise with theory and syntax:
+
+---
+
+Theory:
+1. Definition:  
+   A lambda function is an anonymous function (a function without a name) defined using the `lambda` keyword.
+   
+2. **Purpose**:  
+   They are used when you need a small function for a short period, often as an argument to higher-order functions like `map()`, `filter()`, or `sorted()`.
+
+3. **Syntax**:  
+   A lambda function can have any number of arguments but only a single expression. The result of this expression is automatically returned.
+
+4. **Characteristics**:
+   - They are **single-line** functions.
+   - Do not require a `return` statement; the expression's result is returned by default.
+   - They are not suited for complex logic or multi-line operations.
+
+5. **When to Use**:  
+   Use lambda functions for concise, throwaway functions that you do not intend to reuse.
+
+---
+
+### **Syntax**:
+
+```python
+lambda arguments: expression
+```
+
+- **arguments**: The input parameters to the lambda function (can be zero or more).
+- **expression**: A single expression that is evaluated and returned.
+
+---
+
+### **Examples**:
+
+1. **Basic Example**:
+   ```python
+   square = lambda x: x ** 2
+   print(square(5))  # Output: 25
+   ```
+
+2. **Multiple Arguments**:
+   ```python
+   add = lambda x, y: x + y
+   print(add(3, 7))  # Output: 10
+   ```
+
+3. **No Arguments**:
+   ```python
+   greet = lambda: "Hello, World!"
+   print(greet())  # Output: Hello, World!
+   ```
+
+4. **Using in Higher-Order Functions**:
+   - **`map()`**: Apply a function to each item in an iterable.
+     ```python
+     numbers = [1, 2, 3, 4]
+     squares = map(lambda x: x ** 2, numbers)
+     print(list(squares))  # Output: [1, 4, 9, 16]
+     ```
+   - **`filter()`**: Filter items from an iterable based on a condition.
+     ```python
+     numbers = [1, 2, 3, 4, 5]
+     even_numbers = filter(lambda x: x % 2 == 0, numbers)
+     print(list(even_numbers))  # Output: [2, 4]
+     ```
+   - **`sorted()`**: Sort items using a custom key.
+     ```python
+     items = [(1, 'apple'), (3, 'banana'), (2, 'cherry')]
+     sorted_items = sorted(items, key=lambda x: x[0])
+     print(sorted_items)  # Output: [(1, 'apple'), (2, 'cherry'), (3, 'banana')]
+     ```
+
+5. **Lambda with `if-else`**:
+   ```python
+   check_even = lambda x: "Even" if x % 2 == 0 else "Odd"
+   print(check_even(10))  # Output: Even
+   print(check_even(7))   # Output: Odd
+   ```
+
+6. **Lambda in Data Structures**:
+   ```python
+   points = [{'x': 2, 'y': 3}, {'x': 1, 'y': 5}, {'x': 4, 'y': 1}]
+   points_sorted = sorted(points, key=lambda p: p['x'])
+   print(points_sorted)  # Output: [{'x': 1, 'y': 5}, {'x': 2, 'y': 3}, {'x': 4, 'y': 1}]
+   ```
+
+---
+
+### **Limitations**:
+- **Readability**: Complex logic can make lambda functions hard to read.
+- **Reusability**: Not ideal for reusable or multi-line functions.
+- **Debugging**: Debugging lambdas is more challenging due to lack of function names.
+
+---
+
+### Summary:
+Lambda functions are compact and useful for small, disposable tasks. However, for more complex or reusable logic, **regular functions** defined with `def` are preferred.
